@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Environmental Impact of AI</title>
+
+    <meta name="description" content="A website outlining the environmental impacts of AI. Final project for class CART211.">
+    
+    <!-- Open Graph metadata controls how the page looks when shared on social media -->
+     <meta property="og:type" content="article">
+     <meta property="og:title" content="Environmental Impact of AI">
+     <meta property="og:description" content="Environmental impacts of AI website for CART 211 final project.">
+
+     <!-- The page URL and Image used in Social Media previews -->
+      <meta property="og:url" content="https://hybrid.concordia.ca/btemp/finalproject">
+      <meta property="og:image" content="https://hybrid.concordia.ca/btemp/finalProject/images/energy.jpg">
+
+      <!-- The dimensions and alternative description of the preview -->
+       <meta property="og:image:width" content="1200">
+       <meta property="og:image:height" content="630">
+       <meta property="og:image:alt" content="https://hybrid.concordia.ca/btemp/finalProject/images/energy.jpg">
+
+       <!-- Twitter card metadata controls the appearance of shared links on X -->
+        <!-- PUT CORRECT IMAGE HERE -->
+        <meta name="twitter:card" content="AI Environmental Impact">
+        <meta name="twitter:title" content="Environmental Impact of AI">
+        <meta name="twitter:description" content="A website outlining the environmental impacts of AI for CART 211">
+        <meta name="twitter:image" content="https://hybrid.concordia.ca/btemp/finalProject/images/energy.jpg">
+
+        <!-- Identifies the preferred URL for this page to search engines -->
+         <link rel="canonical" href="https://hybrid.concordia.ca/btemp/finalProject">
+
+         <!-- Adds a small icon to the browser tab -->
+        <link rel="icon" href="assets/favicon.ico">
+
+        <!-- Identifies the author and copyright information -->
+         <meta name="author" content="Beth Templeton">
+         <meta name="copyright" content="Beth Templeton, student project, final project, CART211.">
+
+         <!-- Stylesheet Link -->
+          <link rel="stylesheet" href="styles.css">
+
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <div id="wrapper">
+        <header>
+            <nav>
+            <div class="menu1 img-nav">
+                <button type="button" class="close-menu" aria-label="Close Navigation Menu">
+                    &times;
+                </button>
+
+                <a href="index.html" class="menuI menuI_active">HOME</a><br>
+                <a href="pollution.html" class="nav-grid">
+                    <img src="images/pollution.jpeg" alt="Pollution">
+                    <span class="nav-label">POLLUTION</span>
+                </a>
+                <a href="water.html" class="nav-grid">
+                    <img src="images/water.jpeg" alt="Water">
+                    <span class="nav-label">WATER</span>
+                </a>
+                <a href="data.html" class="nav-grid">
+                    <img src="images/datacentre.jpeg" alt="Datacentre">
+                    <span class="nav-label">DATACENTRES</span>
+                </a>
+                <a href="energy.html" class="nav-grid">
+                    <img src="images/energy.jpeg" alt="Energy">
+                    <span class="nav-label">ENERGY REQUIREMENTS</span>
+                </a>
+                <a href="elements.html" class="nav-grid">
+                    <img src="images/elements.jpeg" alt="Rare earth elements">
+                    <span class="nav-label">RARE EARTH ELEMENTS</span>
+                </a>
+                <a href="slop.html" class="nav-grid">
+                    <img src="images/slop (2).jpeg" alt="AI slop">
+                    <span class="nav-label">AI SLOP</span>
+                </a>
+                <a href="mining.html" class="nav-grid">
+                    <img src="images/mining.jpeg" alt="Lithium pools">
+                    <span class="nav-label">MINING & WASTE</span>
+                </a>
+                <a href="material.html" class="nav-grid">
+                    <img src="images/material.jpeg" alt="Shredded paper">
+                    <span class="nav-label">PHYSICAL MATERIAL</span>
+                </a>
+                <a href="positives.html" class="nav-grid">
+                    <img src="images/positives.jpeg" alt="Smiley face">
+                    <span class="nav-label">POSITIVES</span>
+                </a>
+            </div>
+
+            <div class="hamburger-menu">
+                <button type="button" aria-label="Open Navigation Menu">
+                    <span class="fa fa-bars" aria-hidden="true"></span>
+                </button>
+            </div>
+            </nav>
+        </header>
+
+         <video id="backgroundVideo" autoplay muted playsinline poster="images/startingImage.png">
+        <source src="videos/waterVidFinalFinal.mp4" type="video/mp4">
+        </video>
+
+        <section>
+            <article>
+                <h1>Environmental Impact of AI</h1>
+                <h2>Rare Earth Elements</h2>
+                <p class="info">
+                    As well as lithium, each part of an AI system is made with elements and minerals from the earth that formed billions of years ago. The primary sites of mineral extraction contain acid-bleached rivers, erased landscapes and the extinction of plant and animal species that were vital to the local ecosystem.  
+                </p>
+                <p class="info">
+                    In Baotou, Mongolia, there is an artificial lake filled with toxic black mud that smells of sulphur covering over five and a half miles in diameter. It contains 180 million tons of waste powder from ore processing in the Bayan Obo mines, containing almost 70% of the world's rare earth minerals.
+                </p>
+                <p class="info">
+                    Rare earth elements are essential for GPUs (Graphics Processing Units), are predominantly mined and processed in China, and leave behind lakes of radioactive waste.
+                </p>
+                <p class="info">
+                    The cobalt for batteries relies on mining in the Democratic Republic of Congo that exploits child labour and operates with minimal environmental consideration. 
+                </p>
+            </article>
+        </section>
+    </div>
+
+    <script>
+        // Wait until the HTML document has finished loading.
+        // This ensures the buttons exist before JS tries to select them.
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Find the hamburger button inside the mobile menu container
+            const hamburgerButton = document.querySelector('.hamburger-menu button');
+
+            //Find the X button used to close the navigation menu
+            const closeButton = document.querySelector('.close-menu');
+
+            // Find the container holding the navigation links 
+            const menu1 = document.querySelector('.menu1');
+
+            // // When the hamburger button is clicked, add the class "menu-deployed" to the navigation menu.
+            // Then the CSS uses this class to make the menu visible.
+            hamburgerButton.addEventListener('click', () => {
+                menu1.classList.add('menu-deployed');
+            });
+
+            // When the X button is clicked, remove "menu-deployed" so that the menu closes
+            closeButton.addEventListener('click', () => {
+                menu1.classList.remove('menu-deployed');
+            });
+        });
+    </script>
+</body>
+
+<footer>
+        <p>Copyright Beth Templeton, CART 211, Final Project 2026</p>
+</footer>
+</html>
